@@ -3,7 +3,7 @@ TITLE='DESCENTE 27FW Early Buy 系列樹狀圖'; WM='DESCENTE'; H1='27FW Early B
 LINK='https://marcwang13.github.io/dst-27fw-order/'; PDF='DESCENTE_27FW_EarlyBuy_系列樹狀圖.pdf'
 ROOT='DESCENTE 27FW'; ROOTSUB='Early Buy'; COLS=1
 SALES_BRAND='DESCENTE'; SALES_CHAINS=('直營','動力','雷根')
-FOOT='資料來源：DESCENTE 27FW Early Buy 訂貨系統，2026/12 版。品類銷售佔比＝WHL 系統直營門市＋經銷（動力、雷根）2025/12–2026/11。建議售價＝台灣建議售價（NTD）。角色標籤為艾盟仕內部判斷，供選貨參考。'
+FOOT='資料來源：DESCENTE 27FW Early Buy 訂貨系統，2026/12 版。品類銷售佔比＝WHL 系統專賣店2025/12–2026/11。建議售價＝台灣建議售價（NTD）。角色標籤為艾盟仕內部判斷，供選貨參考。'
 def series(x): return x['theme'] if x['theme']!='SWISS SKI' else 'SWISS SKI GORE-TEX'
 def intro(name,v): return ''
 BOOKS=[dict(k='app',t='服裝',sub='Early Buy',season='27FW',col='#0a3f94',mc='APP',lines=[
