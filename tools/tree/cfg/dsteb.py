@@ -16,5 +16,5 @@ P={
 'D ESSENTIAL':dict(role='主力',pos='外套佔去年服裝銷售約 2 成，D ESSENTIAL 羽絨是冬季外套的走量款。',intro='D ESSENTIAL 羽絨外套、輕量羽絨與羽絨背心。'),
 'CANON':dict(role='高單形象',pos='鵝絨高單外套，形象陳列與冬季高單客群。',intro='CANON 鵝絨填充羽絨外套、輕量羽絨與背心。'),
 'NEO':dict(role='高單形象',pos='GORE-TEX 機能外套，冬季形象款，少量深度。',intro='NEO 系列 GORE-TEX、WINDSTOPPER 防風外套、背心與長褲。'),
-'SWISS SKI GORE-TEX':dict(role='試單觀察',pos='只有一款，SWISS SKI GORE-TEX 防水外套，建議少量試單。',intro='SWISS SKI GORE-TEX 防水外套。'),
+'SWISS SKI GORE-TEX':dict(role='限定款',pos='SWISS SKI GORE-TEX 防水外套，滑雪客群的形象款。',intro='SWISS SKI GORE-TEX 防水外套。'),
 }
